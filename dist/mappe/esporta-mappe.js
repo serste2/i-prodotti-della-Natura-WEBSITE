@@ -456,7 +456,7 @@ var MODES = {
     },
     unit: 'indice',
     better: 'higher',
-    note: 'NDMI: proxy spettrale dell’umidita della vegetazione/superficie; non misura direttamente acqua nel suolo o runoff.'
+    note: 'NDMI: proxy spettrale dell’umidita della vegetazione/superficie.'
   },
 
   'Copertura e vigore | NDVI': {
@@ -477,7 +477,7 @@ var MODES = {
     },
     unit: 'indice',
     better: 'higher',
-    note: 'NDVI: attivita e vigore vegetativo relativo; non equivale direttamente a biomassa o percentuale di copertura.'
+    note: 'NDVI: attivita e vigore vegetativo relativo.'
   },
 
   'Probabilita di copertura vegetale | Dynamic World': {
@@ -519,7 +519,7 @@ var MODES = {
     },
     unit: '°C',
     better: 'lower',
-    note: 'LST Landsat: temperatura radiometrica della superficie. Griglia 30 m; il sensore termico nativo e piu grossolano. Non e temperatura dell’aria.'
+    note: 'LST Landsat: temperatura radiometrica della superficie. Griglia 30 m; il sensore termico nativo e piu grossolano.'
   },
 
   'Ricrescita e disturbo | NBR': {
@@ -557,7 +557,7 @@ var MODES = {
     diffVis: null,
     unit: 'frazione',
     better: 'higher',
-    note: 'Per ogni anno: (NBR anno−NBR 2024) / |NBR 2023−NBR 2024|. Il 2024 vale 0; 1 indica una distanza spettrale pari alla perdita osservata. Non e una misura completa della resilienza ecologica.'
+    note: 'Per ogni anno: (NBR anno−NBR 2024) / |NBR 2023−NBR 2024|. Il 2024 vale 0; 1 indica una distanza spettrale pari alla perdita osservata.'
   }
 };
 

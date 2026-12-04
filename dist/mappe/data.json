@@ -17,7 +17,7 @@
       "name": "Umidita vegetazione/superficie | NDMI",
       "band": "NDMI",
       "unit": "indice",
-      "note": "Proxy dell umidita della vegetazione e superficie; non misura direttamente acqua nel suolo o runoff.",
+      "note": "Proxy dell umidita della vegetazione e superficie.",
       "vis": {
         "min": -0.45,
         "max": 0.55,
@@ -34,7 +34,7 @@
       "name": "Copertura e vigore | NDVI",
       "band": "NDVI",
       "unit": "indice",
-      "note": "Vigore vegetativo relativo; non misura direttamente biomassa o percentuale di copertura.",
+      "note": "Vigore vegetativo relativo.",
       "vis": {
         "min": -0.1,
         "max": 0.9,
@@ -68,7 +68,7 @@
       "name": "Temperatura superficiale | Landsat LST",
       "band": "LST_C",
       "unit": "C",
-      "note": "Temperatura radiometrica superficiale; non temperatura aria o suolo profondo.",
+      "note": "Temperatura radiometrica superficiale.",
       "vis": {
         "min": 16,
         "max": 44,
@@ -103,7 +103,7 @@
       "name": "Recupero spettrale | riferimento 2024",
       "band": "NBR_RECOVERY",
       "unit": "frazione",
-      "note": "(NBR anno − NBR 2024) / max(|NBR 2023 − NBR 2024|, 0,05), limitato tra −1 e 2 prima della media. Non è una percentuale di recupero ecologico.",
+      "note": "(NBR anno − NBR 2024) / max(|NBR 2023 − NBR 2024|, 0,05), limitato tra −1 e 2 prima della media.",
       "vis": {
         "min": -1,
         "max": 2,

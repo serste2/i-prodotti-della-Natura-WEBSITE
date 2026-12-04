@@ -498,7 +498,7 @@ var MODES = {
     },
     unit: 'probabilita',
     better: 'higher',
-    note: 'Somma delle probabilita Dynamic World per alberi, erba, colture, arbusti e vegetazione allagata. E un output di modello.'
+    note: 'Probabilità di presenza di vegetazione (alberi, superfici erbacee, colture, arbusti e vegetazione inondata), stimata da immagini satellitari Sentinel-2 con Dynamic World.'
   },
 
   'Temperatura superficiale | Landsat LST': {

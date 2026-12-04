@@ -51,7 +51,7 @@
       "name": "Probabilita di copertura vegetale | Dynamic World",
       "band": "VEG_PROB",
       "unit": "probabilita",
-      "note": "Somma delle probabilita delle classi vegetali Dynamic World.",
+      "note": "Probabilità di presenza di vegetazione (alberi, superfici erbacee, colture, arbusti e vegetazione inondata), stimata da immagini satellitari Sentinel-2 con Dynamic World.",
       "vis": {
         "min": 0,
         "max": 1,

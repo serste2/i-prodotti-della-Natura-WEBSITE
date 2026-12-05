@@ -317,6 +317,17 @@
     if (!response.ok) throw new Error("Missing language catalogue: " + locale);
     dict = await response.json();
   }
+  if (isHome) {
+    const monitoringCopy = {
+  "en": "Since 2022, we have been exploring Open Forest Protocol to evaluate carbon sink monitoring methods and, through the European citizen science project ECHO Soil, have established a soil baseline at ten sampling points, including two in the Tresubbino riverbed.",
+  "de": "Seit 2022 erproben wir Open Forest Protocol zur Bewertung von Methoden zur Überwachung von Kohlenstoffsenken und haben im Rahmen des europäischen Citizen-Science-Projekts ECHO Soil den Ausgangszustand unserer Böden an zehn Probenahmestellen erfasst, darunter zwei im Flussbett des Tresubbino.",
+  "fr": "Depuis 2022, nous expérimentons Open Forest Protocol pour évaluer les méthodes de suivi des puits de carbone et, grâce au projet européen de science citoyenne ECHO Soil, nous avons caractérisé l’état initial de nos sols en dix points, dont deux dans le lit du Tresubbino.",
+  "es": "Desde 2022, experimentamos con Open Forest Protocol para evaluar métodos de seguimiento de sumideros de carbono y, a través del proyecto europeo de ciencia ciudadana ECHO Soil, hemos caracterizado el estado inicial de nuestros suelos en diez puntos, dos de ellos en el cauce del Tresubbino.",
+  "ja": "2022年から、炭素吸収源のモニタリング手法を評価するためにOpen Forest Protocolを試験的に活用し、欧州の市民科学プロジェクトECHO Soilを通じて、トレスッビーノ川の河床2地点を含む10地点で土壌の基準データを取得しました。",
+  "hi": "2022 से हम कार्बन सिंक की निगरानी के तरीकों का मूल्यांकन करने के लिए Open Forest Protocol का परीक्षण कर रहे हैं और यूरोपीय नागरिक विज्ञान परियोजना ECHO Soil के माध्यम से हमने दस स्थानों पर मिट्टी की आधारभूत स्थिति दर्ज की है, जिनमें दो Tresubbino नदी के तल में हैं।"
+};
+    dict["Dal 2022 sperimentiamo Open Forest Protocol per valutare metodologie di monitoraggio dei carbon sink e, attraverso il progetto europeo di Citizen Science ECHO Soil, abbiamo caratterizzato la baseline dei nostri suoli in dieci punti, di cui due nell’alveo del Tresubbino."] = monitoringCopy[locale];
+  }
   const templatePatterns = Object.keys(dict)
     .filter(key => key.includes("{0}"))
     .sort((a, b) => b.length - a.length)

@@ -398,14 +398,14 @@
 
   window.farmText = translate;
   if (extended) {
-    document.title = isHome ? "i prodotti della natura" : translate(document.title);
+    document.title = isHome ? "i prodotti della Natura" : translate(document.title);
     const description = document.querySelector('meta[name="description"]');
     if (description) description.content = translate(description.content);
   } else if (isHome) {
-    document.title = locale === "ja" ? "i prodotti della natura｜CÍGNULAとINBRUMA" : "i prodotti della natura | CÍGNULA and INBRUMA";
+    document.title = locale === "ja" ? "i prodotti della Natura｜CÍGNULAとINBRUMA" : "i prodotti della Natura | CÍGNULA and INBRUMA";
     document.querySelector('meta[name="description"]')?.setAttribute("content", locale === "ja"
-    ? "i prodotti della natura — 再生型農業、CÍGNULA Mini、INBRUMA dei Carbonari。"
-    : "i prodotti della natura — regenerative agriculture, CÍGNULA Mini and INBRUMA dei Carbonari.");
+    ? "i prodotti della Natura — 再生型農業、CÍGNULA Mini、INBRUMA dei Carbonari。"
+    : "i prodotti della Natura — regenerative agriculture, CÍGNULA Mini and INBRUMA dei Carbonari.");
   }
   translateTree(document);
   document.dispatchEvent(new Event("farm-language-ready"));

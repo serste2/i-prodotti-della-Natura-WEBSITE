@@ -1,0 +1,29 @@
+.bruxelles {
+  --brux-gap: 10px;
+  --brux-width: clamp(230px, 27vw, 360px);
+  padding: 28px 0 26px;
+  background: var(--paper);
+  color: var(--ink);
+  border-bottom: 2px solid var(--ink);
+}
+.brux-copy { padding: 0 clamp(20px, 5vw, 78px); max-width: 1120px; }
+.brux-copy .eyebrow { margin: 0 0 8px; }
+.brux-copy h2 { margin: 0 0 9px; font: 700 clamp(24px, 3.2vw, 39px)/1.1 Roboto, sans-serif; letter-spacing: -.035em; }
+.brux-copy p:not(.eyebrow) { font: 400 14px/1.55 Roboto, sans-serif; margin: 0 0 9px; max-width: 870px; }
+.brux-copy .brux-sub { font-weight: 500; }
+.brux-horizon { display: inline-block; margin: 5px 0 17px; color: inherit; font: 700 11px/1.6 "Roboto Mono", monospace; text-underline-offset: 3px; }
+.brux-horizon:hover { background: var(--y); color: #11110f; }
+.brux-window { overflow-x: auto; scrollbar-width: none; overscroll-behavior-inline: contain; scroll-behavior: auto; padding-inline: clamp(20px, 5vw, 78px); }
+.brux-window::-webkit-scrollbar { display: none; }
+.brux-track, .brux-group { display: flex; gap: var(--brux-gap); width: max-content; }
+.brux-group { flex: none; }
+.brux-photo { width: var(--brux-width); aspect-ratio: 16 / 9; flex: none; padding: 0; border: 1px solid var(--ink); background: #20221e; overflow: hidden; cursor: zoom-in; }
+.brux-photo img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.brux-photo.brux-slide img { object-fit: contain; }
+.brux-photo:focus-visible, .brux-window:focus-visible { outline: 3px solid var(--b); outline-offset: -3px; }
+.brux-lightbox { background: transparent; border: 0; box-shadow: none; padding: 20px; margin: auto; width: 100%; max-width: 100%; max-height: 100%; }
+.brux-lightbox[open] { display: grid; place-items: center; }
+.brux-lightbox img { display: block; max-width: 94vw; max-height: 89vh; width: auto; height: auto; object-fit: contain; }
+.brux-close { position: absolute; top: 4px; right: 8px; z-index: 1; border: 1px solid #fff9; color: #fff; background: #111c; width: 44px; height: 44px; font-size: 28px; cursor: pointer; }
+@media (prefers-color-scheme: dark) { .bruxelles { background: #171a16; color: #f3eddf; border-color: #f3eddf; } .brux-photo { border-color: #d9d8d0; } }
+@media (prefers-reduced-motion: reduce) { .brux-group[aria-hidden="true"] { display: none; } }

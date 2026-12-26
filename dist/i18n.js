@@ -319,14 +319,14 @@
   }
   if (isHome) {
     const monitoringCopy = {
-  "en": "Since 2022, we have been exploring Open Forest Protocol to evaluate carbon sink monitoring methods and, through the European citizen science project ECHO Soil, have established a soil baseline at ten sampling points, including two in the Tresubbino riverbed.",
-  "de": "Seit 2022 erproben wir Open Forest Protocol zur Bewertung von Methoden zur Überwachung von Kohlenstoffsenken und haben im Rahmen des europäischen Citizen-Science-Projekts ECHO Soil den Ausgangszustand unserer Böden an zehn Probenahmestellen erfasst, darunter zwei im Flussbett des Tresubbino.",
-  "fr": "Depuis 2022, nous expérimentons Open Forest Protocol pour évaluer les méthodes de suivi des puits de carbone et, grâce au projet européen de science citoyenne ECHO Soil, nous avons caractérisé l’état initial de nos sols en dix points, dont deux dans le lit du Tresubbino.",
-  "es": "Desde 2022, experimentamos con Open Forest Protocol para evaluar métodos de seguimiento de sumideros de carbono y, a través del proyecto europeo de ciencia ciudadana ECHO Soil, hemos caracterizado el estado inicial de nuestros suelos en diez puntos, dos de ellos en el cauce del Tresubbino.",
-  "ja": "2022年から、炭素吸収源のモニタリング手法を評価するためにOpen Forest Protocolを試験的に活用し、欧州の市民科学プロジェクトECHO Soilを通じて、トレスッビーノ川の河床2地点を含む10地点で土壌の基準データを取得しました。",
-  "hi": "2022 से हम कार्बन सिंक की निगरानी के तरीकों का मूल्यांकन करने के लिए Open Forest Protocol का परीक्षण कर रहे हैं और यूरोपीय नागरिक विज्ञान परियोजना ECHO Soil के माध्यम से हमने दस स्थानों पर मिट्टी की आधारभूत स्थिति दर्ज की है, जिनमें दो Tresubbino नदी के तल में हैं।"
+  "en": "Since 2022, we have been exploring and testing a range of tools for the monitoring, reporting and verification (MRV) of ecosystem and soil health. As part of the European citizen science project ECHO Soil, we collected soil samples at ten sites, including two in the Trasubbino riverbed.",
+  "fr": "Depuis 2022, nous explorons et testons différents outils de suivi, de déclaration et de vérification (MRV) de la santé des écosystèmes et des sols. Dans le cadre du projet européen de sciences participatives ECHO Soil, nous avons prélevé des échantillons de sol en dix points, dont deux dans le lit du Trasubbino.",
+  "de": "Seit 2022 untersuchen und testen wir verschiedene Instrumente für das Monitoring, die Berichterstattung und die Verifizierung (MRV) zur Gesundheit von Ökosystemen und Böden. Im Rahmen des europäischen Bürgerforschungsprojekts ECHO Soil haben wir an zehn Stellen Bodenproben entnommen, davon zwei im Flussbett des Trasubbino.",
+  "es": "Desde 2022 exploramos y probamos distintas herramientas para el monitoreo, reporte y verificación (MRV) de la salud de los ecosistemas y los suelos. En el marco del proyecto europeo de ciencia ciudadana ECHO Soil, recogimos muestras de suelo en diez puntos, dos de ellos en el cauce del Trasubbino.",
+  "ja": "2022年から、生態系と土壌の健全性を測定・報告・検証（MRV）するためのさまざまなツールを調査し、試しています。欧州の市民科学プロジェクト「ECHO Soil」の一環として、Trasubbino川の河床2地点を含む計10地点で土壌を採取しました。",
+  "hi": "2022 से हम पारिस्थितिकी तंत्रों और मिट्टी के स्वास्थ्य की निगरानी, रिपोर्टिंग और सत्यापन (MRV) के लिए अलग-अलग साधनों का अध्ययन और परीक्षण कर रहे हैं। यूरोपीय नागरिक विज्ञान परियोजना ECHO Soil के तहत हमने दस स्थानों से मिट्टी के नमूने लिए, जिनमें से दो Trasubbino नदी के तल में थे।"
 };
-    dict["Dal 2022 sperimentiamo Open Forest Protocol per valutare metodologie di monitoraggio dei carbon sink e, attraverso il progetto europeo di Citizen Science ECHO Soil, abbiamo caratterizzato la baseline dei nostri suoli in dieci punti, di cui due nell’alveo del Tresubbino."] = monitoringCopy[locale];
+    dict["Dal 2022 esploriamo e testiamo diversi strumenti per il monitoraggio, la rendicontazione e la verifica (MRV) dello stato di salute degli ecosistemi e dei suoli. Nell’ambito del progetto europeo di scienza partecipata ECHO Soil abbiamo raccolto campioni di suolo in dieci punti, di cui due nell’alveo del Trasubbino."] = monitoringCopy[locale];
   }
   const templatePatterns = Object.keys(dict)
     .filter(key => key.includes("{0}"))
